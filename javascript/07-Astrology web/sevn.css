@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(208, 169, 169);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#astro{
+    border-radius: 8px;
+    background-color: azure;
+    color: black;
+    padding: 80px;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 55vh;
+    width: 10vw;
+}
+button{
+    padding: 20px;
+    border-radius: 8px;
+    background-color: aquamarine;
+    font-size: medium;
+}
+#result{
+    height: 630px;
+    width: 250px;
+    margin-left: 150px;
+    padding: 5px;
+    border-radius: 8px;
+    background-color: rgb(113, 188, 163);
+    color: black;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+}
+input,label,p,h1{
+    margin: 7px;
+}
